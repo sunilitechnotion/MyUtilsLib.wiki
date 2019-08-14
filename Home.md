@@ -8,7 +8,8 @@ Welcome to the MyUtilsLib wiki!
 **How to Use:**
 Create your ViewHolder class & extend GenericViewHolder
 
-`public class YourViewHolder extends GenericViewHolder {
+`
+public class YourViewHolder extends GenericViewHolder {
     private YourModel mItem;
 
     public YourViewHolder(final View itemView) {
@@ -20,7 +21,8 @@ Create your ViewHolder class & extend GenericViewHolder
         // set whatever you want. for instance;
         name.setText(mItem.getName());
     }
-}`
+}
+`
 
 In your activity/fragment class you can initialize adapter like below;
 
