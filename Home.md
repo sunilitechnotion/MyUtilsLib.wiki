@@ -25,6 +25,12 @@ myPreferences.getPreference("Test")
 
 **2. Common functions can be access using MyAppUtils**
 
+Example:
+
+```
+MyAppUtils.getTodaysDate("dd-mm-yyyy");
+```
+
 **3. Recyclerview Adapter**
 
  
