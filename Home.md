@@ -9,6 +9,9 @@ Welcome to the MyUtilsLib wiki!
 ```
 MyPreferences myPreferences ;
 myPreferences = new MyPreferences(MainActivity.this,"TestLib"); // Second param is Preference Name
+or
+myPreferences = new MyPreferences(MainActivity.this,"TestLib",0); // Second param is Preference Name, Third param is Preference Mode
+
 ```
 
 2. Set Preference
